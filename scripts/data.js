@@ -28,6 +28,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://hc2026.hotchips.org/", "title": "hotchips.org" },
 	{ "url": "https://flopoco.org/", "title": "FloPoCo – Floating-Point Core Generator" },
 	{ "url": "https://blog.jsbarretto.com/post/understanding", "title": "The importance of understanding what the fuck is going on" },
 	{ "url": "https://printserver.ink/blog/laser-printer-cracking-scene-invented-drm/", "title": "How laser printer cracking scene invented their own DRM - UoWPrint Blog" },
