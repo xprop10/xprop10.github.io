@@ -28,6 +28,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://analogicus.com/aic2025/", "title": "analog-ic-2025" },
 	{ "url": "https://hc2026.hotchips.org/", "title": "hotchips.org" },
 	{ "url": "https://flopoco.org/", "title": "FloPoCo – Floating-Point Core Generator" },
 	{ "url": "https://blog.jsbarretto.com/post/understanding", "title": "The importance of understanding what the fuck is going on" },
