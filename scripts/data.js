@@ -28,6 +28,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://erichallahan.github.io/articles/hearing-compensation/", "title": "Compensating for Hearing with Basic Signal Processing" },
 	{ "url": "https://arpelier.com/", "title": "Arpelier - gate process" },
 	{ "url": "https://how-did-i-not-know.vercel.app/", "title": "how did i not know about this?" },
 	{ "url": "https://analogicus.com/aic2025/", "title": "analog-ic-2025" },
