@@ -24,10 +24,15 @@ const blogroll = [
 	{ "url": "https://geohot.github.io/blog/", "title": "the singularity is nearer" },
     { "url": "https://www.nayuki.io/", "title": "Project Nayiki" },
 	{ "url": "https://slatestarcodex.com/", "title": "Slate Star Codex" },
-	{ "url": "https://qntm.org/blog", "title": "qntm" }
+	{ "url": "https://qntm.org/blog", "title": "qntm" },
+	{ "url": "https://voltagedivide.com/", "title": "Voltage" }
 ];
 
 const bookmarks = [
+	{ "url": "https://sebastiano.tronto.net/blog/2025-06-06-webdev/", "title": "A masochist’s guide to web development" },
+	{ "url": "https://lodev.org/cgtutor/raycasting.html", "title": "Lode's Computer Graphics Tutorial" },
+	{ "url": "https://kevinmoran.github.io/posts/mouse_raycasting_derivation.html", "title": "Mouse Raycasting Derivation" },
+	{ "url": "https://armasm.com/", "title": "ARM Assembly By Example" },
 	{ "url": "https://erichallahan.github.io/articles/hearing-compensation/", "title": "Compensating for Hearing with Basic Signal Processing" },
 	{ "url": "https://arpelier.com/", "title": "Arpelier - gate process" },
 	{ "url": "https://how-did-i-not-know.vercel.app/", "title": "how did i not know about this?" },
