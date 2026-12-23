@@ -8,9 +8,7 @@ const NAV_LINKS = [
 const FOOTER_LINKS = [
   { href: 'index.html', label: 'Home', home: true },
   { href: '#', label: 'Back to top' },
-  { href: 'mailto:xprop10', label: 'xprop10' },
-  { href: 'https://github.com/xprop10', label: 'GitHub', external: true },
-  { href: 'archive/resume.pdf', label: 'Resume', external: true },
+  { href: 'https://github.com/xprop10', label: 'GitHub', external: true }
 ];
 
 function renderLinks(links, currentPage) {
