@@ -29,6 +29,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://asicdigitaldesign.wordpress.com/", "title": "Adventures in ASIC Digital Design" },
 	{ "url": "https://sebastiano.tronto.net/blog/2025-06-06-webdev/", "title": "A masochist’s guide to web development" },
 	{ "url": "https://lodev.org/cgtutor/raycasting.html", "title": "Lode's Computer Graphics Tutorial" },
 	{ "url": "https://kevinmoran.github.io/posts/mouse_raycasting_derivation.html", "title": "Mouse Raycasting Derivation" },
