@@ -28,6 +28,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://how-did-i-not-know.vercel.app/", "title": "how did i not know about this?" },
 	{ "url": "https://analogicus.com/aic2025/", "title": "analog-ic-2025" },
 	{ "url": "https://hc2026.hotchips.org/", "title": "hotchips.org" },
 	{ "url": "https://flopoco.org/", "title": "FloPoCo – Floating-Point Core Generator" },
