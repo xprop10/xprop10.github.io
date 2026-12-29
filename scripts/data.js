@@ -25,7 +25,8 @@ const blogroll = [
     { "url": "https://www.nayuki.io/", "title": "Project Nayiki" },
 	{ "url": "https://slatestarcodex.com/", "title": "Slate Star Codex" },
 	{ "url": "https://qntm.org/blog", "title": "qntm" },
-	{ "url": "https://voltagedivide.com/", "title": "Voltage|Divide" }
+	{ "url": "https://voltagedivide.com/", "title": "Voltage|Divide" },
+	{ "url": "https://www.benheck.com/", "title": "ben Heck" }
 ];
 
 const bookmarks = [
