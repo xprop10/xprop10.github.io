@@ -30,6 +30,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://terminaltrove.com/categories/tui/", "title": "terminal-trove: Tui's" },
 	{ "url": "https://nikhilr.io/posts/AirCmd-PoC/", "title": "Proof of Concept for Setting Up a Networkless Shell" },
 	{ "url": "https://asicdigitaldesign.wordpress.com/", "title": "Adventures in ASIC Digital Design" },
 	{ "url": "https://sebastiano.tronto.net/blog/2025-06-06-webdev/", "title": "A masochist’s guide to web development" },
