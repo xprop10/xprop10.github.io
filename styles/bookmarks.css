@@ -49,9 +49,13 @@
   stroke-width: .1;
 }
 
-#graph .cursor {
+#graph .cursor path {
   stroke: var(--link);
   stroke-width: .13;
+}
+
+#graph .cursor circle {
+  fill: transparent;
 }
 
 /* Clicks go to the graph, which opens the nearest dot */

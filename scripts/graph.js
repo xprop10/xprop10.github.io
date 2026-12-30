@@ -11,6 +11,7 @@ const RIM = 12.8;         // length of the axes
 const HUB = 1;            // gap left around the centre
 const GAP = .68;          // closest two dots may sit
 const DOT = .32;          // width of a dot
+const GRIP = 3;           // how far from the cursor's middle a finger can grab it
 
 const graph = document.getElementById('graph');
 const pickedLink = document.getElementById('picked-link');
@@ -118,10 +119,9 @@ for (const [letter, turns] of Object.entries(turnsByLetter)) {
   svg('text', { x, y }, plot, letter);
 }
 
-const cursor = svg('path', {
-  class: 'cursor',
-  d: 'M-.8 -.8H.8V.8H-.8ZM0 -1.7V-.4M0 1.7V.4M-1.7 0H-.4M1.7 0H.4',
-}, plot);
+const cursor = svg('g', { class: 'cursor' }, plot);
+svg('path', { d: 'M-.8 -.8H.8V.8H-.8ZM0 -1.7V-.4M0 1.7V.4M-1.7 0H-.4M1.7 0H.4' }, cursor);
+svg('circle', { r: GRIP }, cursor);   // invisible, so a finger has something to grab
 
 /* ---- Picking a link ---- */
 
@@ -140,10 +140,16 @@ function pick(dot) {
   pickedLink.textContent = dot.title;
 }
 
-function pickNearest(event) {
+// Where the pointer is, in the drawing's own units
+function pointAt(event) {
   const box = plot.getBoundingClientRect();
-  const x = (event.clientX - box.left) / box.width * SIZE;
-  const y = (event.clientY - box.top) / box.height * SIZE;
+  return {
+    x: (event.clientX - box.left) / box.width * SIZE,
+    y: (event.clientY - box.top) / box.height * SIZE,
+  };
+}
+
+function pickNearest({ x, y }) {
   const distance = dot => (dot.x - x) ** 2 + (dot.y - y) ** 2;
   const nearest = dots.reduce((best, dot) => distance(dot) < distance(best) ? dot : best);
   if (nearest !== picked) pick(nearest);
@@ -154,16 +160,40 @@ function pickRandom() {
   pick(others[Math.floor(Math.random() * others.length)]);
 }
 
-// A mouse aims by hovering and opens by clicking. A finger cannot hover, so a
-// tap only picks, and the link under the graph opens it.
+// A mouse aims by hovering and opens by clicking. A finger cannot hover, so it
+// taps a dot or drags the cursor to pick, and the link under the graph opens it.
 let touched = false;
-graph.addEventListener('pointermove', event => {
-  if (event.pointerType !== 'touch') pickNearest(event);
-});
+let grab = null;          // while a finger holds the cursor: its offset from the finger
+
 graph.addEventListener('pointerdown', event => {
   touched = event.pointerType === 'touch';
-  pickNearest(event);
+  const point = pointAt(event);
+  if (touched && cursor.contains(event.target)) {
+    grab = { x: picked.x - point.x, y: picked.y - point.y, moved: false };
+  } else {
+    pickNearest(point);
+  }
 });
+graph.addEventListener('pointermove', event => {
+  const point = pointAt(event);
+  if (event.pointerType !== 'touch') {
+    pickNearest(point);
+  } else if (grab) {
+    const before = picked;
+    pickNearest({ x: point.x + grab.x, y: point.y + grab.y });
+    if (picked !== before) grab.moved = true;
+  }
+});
+graph.addEventListener('pointerup', event => {
+  if (grab && !grab.moved) pickNearest(pointAt(event));   // a tap, not a drag
+  grab = null;
+});
+graph.addEventListener('pointercancel', () => { grab = null; });
+
+// Stops the page scrolling while the cursor is dragged. Touches anywhere else
+// on the graph still scroll.
+cursor.addEventListener('touchstart', event => event.preventDefault(), { passive: false });
+
 graph.addEventListener('click', event => {
   if (touched) event.preventDefault();
 });
