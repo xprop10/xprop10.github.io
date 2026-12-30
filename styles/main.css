@@ -1,0 +1,108 @@
+/* Site inspired by Brian Tomasik - https://briantomasik.com */
+
+/* ---- Colours ---- */
+
+:root {
+  --text: rgb(17, 17, 17);
+  --page: white;
+  --border: rgb(234, 234, 234);
+  --muted: rgb(120, 120, 120);
+  --hover: #FFC;
+  --link: #00e;                  /* the browser's own link blue */
+  --opened: rgb(150, 30, 215);   /* graph dots whose link has been opened */
+}
+
+/* On unless the reader picks light: see scripts/theme.js */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --text: rgb(221, 221, 221);
+  --page: rgb(17, 17, 17);
+  --border: rgb(51, 51, 51);
+  --muted: rgb(150, 150, 150);
+  --hover: rgb(58, 56, 24);
+  --link: rgb(138, 180, 248);
+  --opened: rgb(190, 110, 255);
+}
+
+/* ---- Page ---- */
+
+body {
+  max-width: 760px;
+  margin: auto;
+  padding: 3% 4%;
+  background: var(--page);
+  color: var(--text);
+  font-family: 'opensans', Sans-Serif;
+  font-size: 0.9em;
+  font-weight: 440;
+  line-height: 1.6em;
+}
+
+a:hover,
+button:hover {
+  background-color: var(--hover);
+  text-decoration: underline;
+}
+
+/* Buttons look like the links in the nav */
+button {
+  padding: 0 5px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+nav {
+  font-size: 75%;
+  text-align: right;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0 5px;
+}
+
+nav a,
+footer a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+footer {
+  color: black;
+  font-size: 70%;
+}
+
+/* ---- Content ---- */
+
+li {
+  margin: 0.2em 0;
+}
+
+li a {
+  text-decoration: none;
+}
+
+pre {
+  padding: 2%;
+  border: 1px solid var(--border);
+  white-space: pre-wrap;
+}
+
+article img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1em 0;
+}
+
+/* ---- Dark mode, where swapping a colour is not enough ---- */
+
+/* Light mode leaves links to the browser, so only dark sets them */
+[data-theme="dark"] article a { color: var(--link); }
+[data-theme="dark"] article a:visited { color: rgb(196, 167, 245); }
+[data-theme="dark"] article img { filter: brightness(.85); }
+[data-theme="dark"] footer { color: var(--text); }
+[data-theme="dark"] hr { border-color: rgb(70, 70, 70); border-style: solid none none; }

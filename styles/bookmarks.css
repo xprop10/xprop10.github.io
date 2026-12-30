@@ -1,0 +1,107 @@
+/* The graph and random link on the bookmarks page: see scripts/graph.js */
+
+/* Floats in the empty space beside the blogroll, so the lists keep their layout */
+.graph-panel {
+  float: right;
+  width: 300px;
+  margin-top: 1em;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .graph-panel {
+    float: none;
+    max-width: 100%;
+    margin: 1em auto 0;
+  }
+}
+
+/* ---- Graph ---- */
+
+#graph {
+  display: block;
+  color: var(--text);
+  touch-action: manipulation;
+}
+
+#graph:hover {
+  background: none;
+}
+
+#graph svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  cursor: crosshair;
+}
+
+#graph text {
+  fill: var(--muted);
+  font-size: 1.1px;
+  dominant-baseline: central;
+  text-anchor: middle;
+}
+
+#graph path {
+  fill: none;
+  stroke: rgb(128, 128, 128, .25);
+  stroke-width: .1;
+}
+
+#graph .cursor {
+  stroke: var(--link);
+  stroke-width: .13;
+}
+
+/* Clicks go to the graph, which opens the nearest dot */
+#graph a {
+  color: inherit;
+  pointer-events: none;
+}
+
+/* Dots: --age runs from 0 (newest, biggest, darkest) to 1 (oldest) */
+#graph rect {
+  rx: 50%;
+  fill: currentColor;
+  opacity: calc(1 - .55 * var(--age));
+  transform: scale(calc(1.5 - .45 * var(--age)));
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+#graph a:visited rect {
+  fill: var(--opened);
+}
+
+#graph a rect.same-site,
+#graph a rect.picked {
+  fill: var(--link);
+  opacity: 1;
+}
+
+#graph a rect.picked {
+  transform: scale(1.7);
+}
+
+/* ---- Random link ---- */
+
+#random {
+  margin: 1em 0 0;
+  font-size: 75%;
+}
+
+#random + p {
+  min-height: 3.2em;
+  margin: .2em 0 0;
+}
+
+#picked-link {
+  text-decoration: none;
+}
+
+#picked-link:hover,
+li a.picked {
+  background-color: var(--hover);
+  text-decoration: underline;
+}

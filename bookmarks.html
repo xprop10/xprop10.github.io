@@ -1,41 +1,47 @@
 <!DOCTYPE html>
 <html lang="en-US">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="styles.css">
-<link rel="icon" href="archive/red.jpg">
-<title>xprop10 - Bookmarks</title>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>xprop10 - Bookmarks</title>
+  <link rel="icon" href="images/red.jpg">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/bookmarks.css">
+  <script src="scripts/theme.js"></script>
 </head>
 <body>
-<header>
-<nav id="site-nav"></nav>
+  <header>
+    <nav id="site-nav"></nav>
+    <h1>Bookmarks</h1>
+  </header>
 
-<h1>Bookmarks</h1>
-</header>
+  <article>
+    <p>intersting sites/references/articles/blogs and bookmark worthy stuff i found on the web :)</p>
+    <hr>
 
-<article>
-	<p>intersting sites/references/articles/blogs and bookmark worthy stuff i found on the web :) </p>
-<hr>
+    <aside class="graph-panel">
+      <a id="graph" tabindex="-1" aria-hidden="true"></a>
+      <button id="random" type="button">Random link</button>
+      <p><a id="picked-link"></a></p>
+    </aside>
 
-	<h3>Blogroll</h3>
-	
-	<ul id="blogroll-list"></ul>
+    <h3>Blogroll</h3>
+    <ul id="blogroll-list"></ul>
+    <hr>
 
-<hr>
-	<h3>Bookmarks</h3>
+    <h3>Bookmarks</h3>
+    <ul id="bookmarks-list"></ul>
+  </article>
+  <br>
 
-	<ul id="bookmarks-list"></ul>
+  <footer>
+    <hr>
+    <p id="site-footer-links"></p>
+  </footer>
 
-</article>
-<br>
-<footer>
-	<hr>
-	<p id="site-footer-links"></p>
-</footer>
-<script src="scripts/layout.js"></script>
-<script src="scripts/data.js"></script>
-<script src="scripts/data-script.js"></script>
+  <script src="scripts/layout.js"></script>
+  <script src="scripts/data.js"></script>
+  <script src="scripts/lists.js"></script>
+  <script src="scripts/graph.js"></script>
 </body>
 </html>
