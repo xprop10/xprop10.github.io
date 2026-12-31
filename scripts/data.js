@@ -32,6 +32,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://glasgow-embedded.org/en/intro.html", "title": "Glassgow Interface Explorer" },
 	{ "url": "https://www.lamptech.co.uk/", "title": "Lamptech" },
 	{ "url": "https://tromp.github.io/cl/diagrams.html", "title": "Lambda Diagrams" },
 	{ "url": "http://leapsecond.com/great2005/", "title": "Project GREAT" },
