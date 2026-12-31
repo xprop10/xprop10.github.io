@@ -32,7 +32,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
-	{ "url": "https://jon-jacky.github.io/home/links.html", "title": "Intersting Website\\s" },
+	{ "url": "https://jon-jacky.github.io/home/links.html", "title": "Intersting Websites" },
 	{ "url": "https://glasgow-embedded.org/en/intro.html", "title": "Glassgow Interface Explorer" },
 	{ "url": "https://www.lamptech.co.uk/", "title": "Lamptech" },
 	{ "url": "https://tromp.github.io/cl/diagrams.html", "title": "Lambda Diagrams" },
