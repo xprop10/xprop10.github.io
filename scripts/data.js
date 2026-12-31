@@ -26,10 +26,19 @@ const blogroll = [
 	{ "url": "https://slatestarcodex.com/", "title": "Slate Star Codex" },
 	{ "url": "https://qntm.org/blog", "title": "qntm" },
 	{ "url": "https://voltagedivide.com/", "title": "Voltage|Divide" },
-	{ "url": "https://www.benheck.com/", "title": "ben Heck" }
+	{ "url": "https://www.benheck.com/", "title": "ben Heck" },
+	{ "url": "https://www.quinapalus.com/", "title": "quinapalus" },
+	{ "url": "https://www.windytan.com/p/posts.html", "title": "Absorptions" }
 ];
 
 const bookmarks = [
+	{ "url": "https://www.lamptech.co.uk/", "title": "Lamptech" },
+	{ "url": "https://tromp.github.io/cl/diagrams.html", "title": "Lambda Diagrams" },
+	{ "url": "http://leapsecond.com/great2005/", "title": "Project GREAT" },
+	{ "url": "https://monster6502.com/", "title": "Monster 6502" },
+	{ "url": "https://www.chrisfenton.com/homebrew-cray-1a/", "title": "Homebrew Cray-1A" },
+	{ "url": "https://seanriddle.com/decap", "title": "Decapping Chips" },
+	{ "url": "https://zeptobars.com/en/", "title": "zeptobars - die shots" },
 	{ "url": "https://terminaltrove.com/categories/tui/", "title": "terminal-trove: Tui's" },
 	{ "url": "https://nikhilr.io/posts/AirCmd-PoC/", "title": "Proof of Concept for Setting Up a Networkless Shell" },
 	{ "url": "https://asicdigitaldesign.wordpress.com/", "title": "Adventures in ASIC Digital Design" },
