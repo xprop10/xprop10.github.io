@@ -32,6 +32,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://yarchive.net/", "title": "Usenet Archives" },
 	{ "url": "https://jon-jacky.github.io/home/links.html", "title": "Intersting Websites" },
 	{ "url": "https://glasgow-embedded.org/en/intro.html", "title": "Glassgow Interface Explorer" },
 	{ "url": "https://www.lamptech.co.uk/", "title": "Lamptech" },
