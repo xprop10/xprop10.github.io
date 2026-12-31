@@ -28,10 +28,15 @@ const blogroll = [
 	{ "url": "https://voltagedivide.com/", "title": "Voltage|Divide" },
 	{ "url": "https://www.benheck.com/", "title": "ben Heck" },
 	{ "url": "https://www.quinapalus.com/", "title": "quinapalus" },
-	{ "url": "https://www.windytan.com/p/posts.html", "title": "Absorptions" }
+	{ "url": "https://www.windytan.com/p/posts.html", "title": "Absorptions" },
+	{ "url": "https://deepchip.com/", "title": "Deep Chip" }
 ];
 
 const bookmarks = [
+	{ "url": "https://skyhold.org/garden/meta/", "title": "Links to Even More Links!" },
+	{ "url": "https://susam.net/wander/", "title": "Wander -- serach" },
+	{ "url": "https://github.com/e-n-f/if-then-else/blob/master/if-then-else.md", "title": "if-then-else had to be invented" },
+	{ "url": "https://twobithistory.org/", "title": "Two-Bit History" },
 	{ "url": "https://yarchive.net/", "title": "Usenet Archives" },
 	{ "url": "https://jon-jacky.github.io/home/links.html", "title": "Intersting Websites" },
 	{ "url": "https://glasgow-embedded.org/en/intro.html", "title": "Glassgow Interface Explorer" },
