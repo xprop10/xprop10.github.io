@@ -33,6 +33,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://nilscrm.dev/ipu.html", "title": "Interaction Processing Units" },
 	{ "url": "https://amalieanderson.com/collections/originals", "title": "Goose Paintings" },
 	{ "url": "https://taylor.fyi/manuals/", "title": "Read the Manual" },
 	{ "url": "https://curiousengineer.eu/", "title": "The Curious Engineer: tech blogs and their complete archives" },
