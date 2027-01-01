@@ -33,6 +33,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://docs.hackerfab.org/home", "title": "Hacker Fab" },
 	{ "url": "https://uoft-ic-hackathon.devpost.com/project-gallery", "title": "UofT ASIC Team - IC Hackathon" },
 	{ "url": "https://fgiesen.wordpress.com/2026/08/25/memory-ordering-in-cpus/", "title": "Memory ordering in CPUs | The ryg blog" },
 	{ "url": "https://100r.co/site/home.html", "title": "100r.co" },
