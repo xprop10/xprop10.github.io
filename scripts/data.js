@@ -33,6 +33,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://prikaz98.github.io/Posts/The%20Hidden%20Complexity%20of%20Text%20Editors.html", "title": "The Hidden Complexity of Text Editors" },
 	{ "url": "https://atx.name/electronics/hardcaml-to-74-series-logic/", "title": "Hardcaml to 74-series logic" },
 	{ "url": "https://skyhold.org/garden/meta/", "title": "Links to Even More Links!" },
 	{ "url": "https://susam.net/wander/", "title": "Wander -- serach" },
