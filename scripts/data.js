@@ -33,6 +33,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://atx.name/electronics/hardcaml-to-74-series-logic/", "title": "Hardcaml to 74-series logic" },
 	{ "url": "https://skyhold.org/garden/meta/", "title": "Links to Even More Links!" },
 	{ "url": "https://susam.net/wander/", "title": "Wander -- serach" },
 	{ "url": "https://github.com/e-n-f/if-then-else/blob/master/if-then-else.md", "title": "if-then-else had to be invented" },
