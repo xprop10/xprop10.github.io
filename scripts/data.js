@@ -33,6 +33,8 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://uoft-ic-hackathon.devpost.com/project-gallery", "title": "UofT ASIC Team - IC Hackathon" },
+	{ "url": "https://fgiesen.wordpress.com/2026/08/25/memory-ordering-in-cpus/", "title": "Memory ordering in CPUs | The ryg blog" },
 	{ "url": "https://100r.co/site/home.html", "title": "100r.co" },
 	{ "url": "https://nilscrm.dev/ipu.html", "title": "Interaction Processing Units" },
 	{ "url": "https://amalieanderson.com/collections/originals", "title": "Goose Paintings" },
