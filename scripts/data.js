@@ -33,6 +33,7 @@ const blogroll = [
 ];
 
 const bookmarks = [
+	{ "url": "https://100r.co/site/home.html", "title": "100r.co" },
 	{ "url": "https://nilscrm.dev/ipu.html", "title": "Interaction Processing Units" },
 	{ "url": "https://amalieanderson.com/collections/originals", "title": "Goose Paintings" },
 	{ "url": "https://taylor.fyi/manuals/", "title": "Read the Manual" },
